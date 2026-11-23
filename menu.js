@@ -92,6 +92,11 @@ function goCredits() {
     setTimeout(() => goTo("credits.html"), 1200);
 };
 
+function goEditor() {
+    transition()
+    setTimeout(() => goTo("levelEditor.html"), 1200);
+};
+
 function goTo(href) {
     window.location.href = href
 };
@@ -99,6 +104,10 @@ function goTo(href) {
 function transition() {
     const box = document.getElementById("transitionBox")
     box.style.right = "0%";
+    setTimeout(() => {
+        box.style.right = "-200%"
+    }, 1300);
+    
 };
 
 function openLevelSelection() {

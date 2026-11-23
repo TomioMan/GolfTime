@@ -16,6 +16,10 @@
     flex-direction: column;
     justify-content: center;
     align-items: center;
+    button:nth-child(4){
+        transform: scaleY(0.65);
+        margin: -4px 0;
+    }
 }
 
 .button {
@@ -218,8 +222,6 @@
             font-size: 20px;
             text-align: left;
             margin: -25px 0 -25px 8px;
-        }
-        span{
         }
     }
     button:hover{

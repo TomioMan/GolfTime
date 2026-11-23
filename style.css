@@ -245,7 +245,11 @@ body {
 }
 .victory_screen_left_level_name {
     font-size: 30px;
+    text-align: left;
     height: 50px;
+    width: 500px;
+    position: relative;
+    left: 90px;
 }
 .victory_screen_levels {
     display: flex;
@@ -283,6 +287,29 @@ body {
     transform: translateX(0px);
     transition: 200ms;
 }
+@font-face {
+    font-family: 'comic_sans_bold';
+    src: url('media/fonts/Comic\ Sans\ MS\ Bold.ttf');
+}
+.level_navigation button:nth-child(4){
+    width: 220px;
+    height: 45px;
+    img{
+        width: 100%;
+        height: 100%;
+    }
+    p{
+        width: 0;
+        height: 0;
+        color: white;
+        font-size: 20px;
+        font-weight: 10000;
+        letter-spacing: 10px;
+        font-family: comic_sans_bold, sans-serif;
+        margin: 0 0 28px -90px;
+        position: fixed;
+    }
+}
 #previousLevelButton2 img{
     transform: rotateZ(180deg);
 }
@@ -303,6 +330,8 @@ body {
 #nextLevelButton2:hover img{
     transform: translateX(5px);
 }
+
+
 #nextLevelButton, #againLevelButton, #previousLevelButton {
     width: 70px;
     height: 70px;
