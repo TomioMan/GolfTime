@@ -12,35 +12,73 @@
 }
 
 .menu_content{
+    margin-top: 10px;
     display: flex;
-    flex-direction: column;
+    width: 80%;
     justify-content: center;
     align-items: center;
-    button:nth-child(4){
-        transform: scaleY(0.65);
-        margin: -4px 0;
+    flex-direction: column;
+    flex-wrap: wrap;
+    gap: 10px;
+}
+
+@font-face {
+    font-family: 'comic_sans_bold';
+    src: url('media/fonts/Comic\ Sans\ MS\ Bold.ttf');
+}
+
+.menu_button{
+    display: flex;
+    width: 350px;
+    height: 60px;
+    margin: 5px 0;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    background-color: rgba(255, 255, 255, 0);
+    border: none;
+    p{
+        width: 350px;
+        height: 0;
+        color: white;
+        font-size: 18px;
+        font-weight: 10000;
+        letter-spacing: 10px;
+        font-family: comic_sans_bold, sans-serif;
+        margin: 0 0 28px -0px;
+        position: fixed;
+        span{
+            font-size: 10px;
+            letter-spacing: 3px;
+            font-family: comic sans ms, sans-serif;
+        }
+        transform: scaleX(1.1);
+    }
+    img{
+        width: 350px;
+        height: 100%;
+    }
+}
+.menu_button:nth-child(4){
+    p{
+        line-height: 10px;
+        margin: 0 0 18px -0px;
+    }
+}
+.menu_button:nth-child(5){
+    p{
+        letter-spacing: 7px;
     }
 }
 
-.button {
-    width: 160px;
-    margin: 10px;
-    padding: 10px;
-    font-size: 15px;
-    background-color: rgb(255, 255, 255);
-    transition: 200ms ease-in-out;
-    border: 2px solid black;
-}
-
-.button:hover {
+.menu_button:hover {
     animation: button 250ms infinite ease-in-out;
-    background-color: rgb(255, 221, 234);
 }
 
 @keyframes button {
-    0% { transform: rotateZ(3deg) scale(1.1); filter: saturate(1); }
-    50% { transform: rotateZ(-3deg) scale(1.1); filter: saturate(5); }
-    100% { transform: rotateZ(3deg) scale(1.1); filter: saturate(1); }
+      0% { transform: rotateZ(2deg)  scale(1.1); filter: saturate(1);}
+     50% { transform: rotateZ(-2deg) scale(1.1); filter: saturate(5);}
+    100% { transform: rotateZ(2deg)  scale(1.1); filter: saturate(1);}
 }
 
 .transition-box {
@@ -71,12 +109,13 @@
 .logo {
     animation: logo 2s infinite ease-in-out;
     transition: 300ms ease-in-out;
+
 }
 
 @keyframes logo {
-    0% { transform: rotateZ(3deg); }
-    50% { transform: rotateZ(-3deg); }
-    100% { transform: rotateZ(3deg); }
+      0% { transform: rotateZ(3deg)}
+     50% { transform: rotateZ(-3deg)}
+    100% { transform: rotateZ(3deg)}
 }
 
 .warning_box ,.level_selector{
