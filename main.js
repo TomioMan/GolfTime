@@ -1494,9 +1494,3 @@ function gradeLevel(worldIndex, levelIndex) {
         gradeImage.src = "media/images/grade F.png";
     }
 }
-
-Composite.add(world, [
-        Bodies.polygon(200, 460, 3, 60),
-        Bodies.polygon(400, 460, 5, 60),
-        Bodies.rectangle(600, 460, 80, 80)
-]);

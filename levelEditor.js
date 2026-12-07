@@ -440,9 +440,25 @@ const parseSavedMovingPlatformCoords = (savedValue = '') => {
             const match = entry.match(/row(\d+),col(\d+)/i);
             if (!match) return null;
 
+            let Xfinal;
+            if (((Number(match[2]) + 1) * cellSize) - 45 == 0){
+                Xfinal = 1;
+            }
+            else {
+                Xfinal = ((Number(match[2]) + 1) * cellSize) - 45;
+            }
+
+            let Yfinal;
+            if (((Number(match[2]) + 1) * cellSize) - 45 == 0){
+                Yfinal = 1;
+            }
+            else {
+                Yfinal = ((Number(match[2]) + 1) * cellSize) - 45;
+            }
+
             return {
-                X: (Number(match[2]) + 1) * cellSize,
-                Y: (Number(match[1]) + 1) * cellSize
+                X: Xfinal,
+                Y: Yfinal
             };
         })
         .filter(Boolean);
@@ -458,7 +474,7 @@ const getMovingPlatformCreateCallFromCell = (cell, positionOverride = null) => {
     const speedInput = document.getElementById('movingPlatform_inputSpeed');
     const waitInput = document.getElementById('movingPlatform_inputWait');
     const speed = Number(speedInput?.value) || 100;
-    const waitMs = Number(waitInput?.value) || 500;
+    const waitMs = Number(waitInput?.value) || 0;
     const width = 90;
     const height = 16;
 
@@ -516,3 +532,13 @@ movingPlatformTable.querySelectorAll('button').forEach((btn) => {
     setMovingPlatformButtonDisplay(btn);
 });
 
+//Side Hamburger Menu
+let HamburgerActive = false;
+function switchHamburgerState(){
+    HamburgerActive = -HamburgerActive;
+    applyHamburgerState();
+    console.log("hamburger " + HamburgerActive)
+}
+function applyHamburgerState(){
+
+}
